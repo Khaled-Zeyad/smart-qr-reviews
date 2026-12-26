@@ -1,0 +1,26 @@
+# secrets and local config
+.env
+.env.*
+!.env.example
+
+# runtime data (SQLite, logos)
+data/
+*.db
+*.db-wal
+*.db-shm
+*.sqlite3
+
+# local-only material (business plan, generators, scratch)
+local/
+*.pptx
+
+# python / node
+.venv/
+venv/
+__pycache__/
+*.pyc
+node_modules/
+
+# misc
+*.log
+.DS_Store
